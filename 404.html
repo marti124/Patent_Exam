@@ -88,8 +88,10 @@ var moved={"forgotten_half_chapter_1.html":["Forgotten_Half_Chapter_1.html","htt
   if(location.hash&&to.indexOf('#')<0&&ext==='html')to+=location.hash;
   if(to.split('#')[0]===location.href.split(/[?#]/)[0])return;
   var file=hit[1].split('#')[0].split('/').pop();
+  var site=hit[1].split('/')[3];
+  if(file&&site!==location.pathname.split('/')[1])file=site+'/'+file;
   document.getElementById('was').textContent=name;
-  document.getElementById('now').textContent=file||'the book\u2019s sign-up page';
+  document.getElementById('now').textContent=file.split('/').pop()?file:'the book\u2019s sign-up page';
   var go=document.getElementById('go'),addr=document.getElementById('addr');
   go.href=addr.href=to;addr.textContent=hit[1];
   go.textContent={pdf:'Open the PDF',docx:'Get the Word file',xlsx:'Get the spreadsheet',png:'Open the picture',mp3:'Play the audio'}[ext]||'Go to the page';
