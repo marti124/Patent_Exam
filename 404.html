@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found &mdash; The Last Human Driver</title>
+<!-- GitHub shows this page for any address on this site that does not exist.
+     To forward another old name, add it to the list named "moved" below. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{--parchment:#e7cea5;--parchment-light:#f3e7cf;--navy:#1c2c4c;--ink:#2b2417;--gold:#8a6d3b;--rule:#b89968;}
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{background:var(--parchment);color:var(--ink);font-family:"EB Garamond",Georgia,serif;
+    font-size:19px;line-height:1.55;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:680px;margin:0 auto;padding:28px 22px 48px;}
+  .sheet{background:#ffffff;border:1px solid var(--rule);box-shadow:0 2px 18px rgba(28,44,76,.12);}
+  .banner{display:block;width:100%;height:auto;border-bottom:3px solid var(--navy);}
+  .body{padding:26px 40px 30px;text-align:center;}
+  .kicker{font-family:"Cinzel",serif;font-weight:500;color:var(--gold);font-size:.8rem;
+    letter-spacing:.12em;text-transform:uppercase;margin:0 0 .5rem;}
+  h1{font-family:"Cinzel",serif;font-weight:700;color:var(--navy);font-size:1.45rem;
+    letter-spacing:.02em;line-height:1.25;margin:0 0 .9rem;}
+  p{margin:0 0 .9rem;}
+  .old,.new{font-family:Consolas,"Courier New",monospace;font-size:.84rem;overflow-wrap:anywhere;}
+  .old{color:#8a7a5c;text-decoration:line-through;}
+  .new{color:var(--navy);font-weight:bold;}
+  .btn{display:inline-block;background:var(--navy);color:#fbf5e9;font-family:"Cinzel",serif;font-weight:700;
+    font-size:1rem;letter-spacing:.04em;text-decoration:none;padding:13px 26px;border-radius:5px;
+    border:2px solid var(--navy);margin:.3rem 0 .9rem;}
+  .btn:hover,.btn:focus{background:#ffffff;color:var(--navy);}
+  a{color:var(--gold);overflow-wrap:anywhere;}
+  a:hover{color:var(--navy);}
+  .addr{font-size:.86rem;}
+  .divider{border:none;border-top:1px solid var(--rule);width:110px;margin:1.1rem auto;}
+  .small{font-size:.95rem;color:#5a4a2e;margin:0;}
+  @media (max-width:560px){.body{padding:22px 20px 26px;} h1{font-size:1.25rem;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="sheet">
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://marti124.github.io/Patent_BkSignup/banner.jpg" width="1600" height="1290">
+      <img class="banner" src="https://marti124.github.io/Patent_BkSignup/banner_wide.jpg" width="2000" height="672" alt="The Last Human Driver: How Federal Rules Unconstitutionally Block the Affordable New Trucks and Cars That Would Make Self-Driving a Losing Bet. A robot drives a white truck on the open road; a man in a blue truck waits behind a gate with a padlock that reads Federal Rules Since 1970.">
+    </picture>
+    <div class="body" id="missing">
+      <p class="kicker">The open-book examination and sample chapters</p>
+      <h1>That page is not here</h1>
+      <p>The address may have a typing mistake, or the file may have been renamed or removed. The book&rsquo;s title is now
+      <em>The Last Human Driver</em> (formerly titled <em>The Second Monopoly</em> and, before that,
+      <em>The Forgotten Half of the Patent Clause</em>).</p>
+      <p><a class="btn" href="https://marti124.github.io/Patent_Exam/">Go to this site&rsquo;s home page</a></p>
+      <p>You can click the button above to go there, or click this address:<br>
+      <a class="addr" href="https://marti124.github.io/Patent_Exam/">https://marti124.github.io/Patent_Exam/</a></p>
+      <hr class="divider">
+      <p class="small">The home page shows what this site offers. The book&rsquo;s <a href="https://marti124.github.io/Patent_BkSignup/">sign-up page</a> has the foreword, sample chapters and more.</p>
+    </div>
+    <div class="body" id="found" hidden>
+      <p class="kicker">The open-book examination and sample chapters</p>
+      <h1>This file has moved</h1>
+      <p>The book&rsquo;s title has changed. It is now <em>The Last Human Driver</em> (formerly titled <em>The Second Monopoly</em>
+      and, before that, <em>The Forgotten Half of the Patent Clause</em>), and older files were renamed or replaced.</p>
+      <p><span class="old" id="was"></span><br>
+      is now at<br>
+      <span class="new" id="now"></span></p>
+      <p><a class="btn" id="go" href="https://marti124.github.io/Patent_Exam/">Go to the page</a></p>
+      <p>You can click the button above, or click this address:<br>
+      <a class="addr" id="addr" href="https://marti124.github.io/Patent_Exam/">https://marti124.github.io/Patent_Exam/</a></p>
+      <hr class="divider">
+      <p class="small">Please update your bookmark or link. You can also start from <a href="https://marti124.github.io/Patent_Exam/">this site&rsquo;s home page</a>. The book&rsquo;s <a href="https://marti124.github.io/Patent_BkSignup/">sign-up page</a> has the foreword, sample chapters and more.</p>
+    </div>
+  </div>
+</div>
+<script>
+/* old file name (lower case) : [old file name, where it is now] */
+var moved={"forgotten_half_chapter_1.html":["Forgotten_Half_Chapter_1.html","https://marti124.github.io/Patent_Exam/Four_Problems_One_Remedy.html"],"forgotten_half_chapter_28.html":["Forgotten_Half_Chapter_28.html","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself.html"],"forgotten_half_chapter_28.pdf":["Forgotten_Half_Chapter_28.pdf","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself.pdf"],"forgotten_half_chapter_34.html":["Forgotten_Half_Chapter_34.html","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself.html"],"forgotten_half_chapter_34.pdf":["Forgotten_Half_Chapter_34.pdf","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself.pdf"],"forgotten_half_chapter_35.html":["Forgotten_Half_Chapter_35.html","https://marti124.github.io/Patent_Exam/When_Outsiders_Advance_Constitutional_Law.html"],"forgotten_half_chapter_36.html":["Forgotten_Half_Chapter_36.html","https://marti124.github.io/Patent_Exam/When_Outsiders_Advance_Constitutional_Law.html"],"forgotten_half_chapter_9.html":["Forgotten_Half_Chapter_9.html","https://marti124.github.io/Patent_Exam/When_Outsiders_Advance_Constitutional_Law.html"],"forgotten_half_brief.html":["Forgotten_Half_Brief.html","https://marti124.github.io/Patent_Exam/Book_Brief.html"],"forgotten_half_two_volume_brief.html":["Forgotten_Half_Two_Volume_Brief.html","https://marti124.github.io/Patent_Exam/Book_Brief.html"],"forgotten_half_preface.html":["Forgotten_Half_Preface.html","https://marti124.github.io/Patent_Exam/Preface.html"],"forgotten_half_mini_preface.html":["Forgotten_Half_Mini_Preface.html","https://marti124.github.io/Patent_Exam/Preface.html"],"forgotten_half_foreword.html":["Forgotten_Half_Foreword.html","https://marti124.github.io/Patent_BkSignup/Foreword.html"],"forgotten_half_invitation_to_review.html":["Forgotten_Half_Invitation_to_Review.html","https://marti124.github.io/Patent_Exam/Invitation_to_Review.html"],"forgotten_half_invitation_to_review.pdf":["Forgotten_Half_Invitation_to_Review.pdf","https://marti124.github.io/Patent_Exam/Invitation_to_Review.html"],"forgotten_half_invitation_to_review.docx":["Forgotten_Half_Invitation_to_Review.docx","https://marti124.github.io/Patent_Exam/Invitation_to_Review.html"],"forgotten_half_invitation_to_review_print.html":["Forgotten_Half_Invitation_to_Review_PRINT.html","https://marti124.github.io/Patent_Exam/Invitation_to_Review.html"],"second_monopoly_chapter_1.html":["Second_Monopoly_Chapter_1.html","https://marti124.github.io/Patent_Exam/Four_Problems_One_Remedy.html"],"second_monopoly_chapter_28.html":["Second_Monopoly_Chapter_28.html","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself.html"],"second_monopoly_chapter_28.pdf":["Second_Monopoly_Chapter_28.pdf","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself.pdf"],"second_monopoly_chapter_34.html":["Second_Monopoly_Chapter_34.html","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself.html"],"second_monopoly_chapter_34.pdf":["Second_Monopoly_Chapter_34.pdf","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself.pdf"],"second_monopoly_chapter_36.html":["Second_Monopoly_Chapter_36.html","https://marti124.github.io/Patent_Exam/When_Outsiders_Advance_Constitutional_Law.html"],"second_monopoly_chapter_9.html":["Second_Monopoly_Chapter_9.html","https://marti124.github.io/Patent_Exam/When_Outsiders_Advance_Constitutional_Law.html"],"second_monopoly_brief.html":["Second_Monopoly_Brief.html","https://marti124.github.io/Patent_Exam/Book_Brief.html"],"second_monopoly_two_volume_brief.html":["Second_Monopoly_Two_Volume_Brief.html","https://marti124.github.io/Patent_Exam/Book_Brief.html"],"second_monopoly_preface.html":["Second_Monopoly_Preface.html","https://marti124.github.io/Patent_Exam/Preface.html"],"second_monopoly_mini_preface.html":["Second_Monopoly_Mini_Preface.html","https://marti124.github.io/Patent_Exam/Preface.html"],"second_monopoly_foreword.html":["Second_Monopoly_Foreword.html","https://marti124.github.io/Patent_BkSignup/Foreword.html"],"second_monopoly_invitation_to_review.html":["Second_Monopoly_Invitation_to_Review.html","https://marti124.github.io/Patent_Exam/Invitation_to_Review.html"],"second_monopoly_invitation_to_review.pdf":["Second_Monopoly_Invitation_to_Review.pdf","https://marti124.github.io/Patent_Exam/Invitation_to_Review.html"],"second_monopoly_invitation_to_review.docx":["Second_Monopoly_Invitation_to_Review.docx","https://marti124.github.io/Patent_Exam/Invitation_to_Review.html"],"second_monopoly_invitation_to_review_print.html":["Second_Monopoly_Invitation_to_Review_PRINT.html","https://marti124.github.io/Patent_Exam/Invitation_to_Review.html"],"chapter_28_reason_the_constitutional_argument_yourself_exam_attachment.pdf":["Chapter_28_Reason_the_Constitutional_Argument_Yourself_EXAM_ATTACHMENT.pdf","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself_Exam.pdf"],"chapter_28_reason_the_constitutional_argument_yourself_exam_attachment.docx":["Chapter_28_Reason_the_Constitutional_Argument_Yourself_EXAM_ATTACHMENT.docx","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself_Exam.docx"],"chapter_28_reason_the_constitutional_argument_yourself_exam_score_page.pdf":["Chapter_28_Reason_the_Constitutional_Argument_Yourself_EXAM_SCORE_PAGE.pdf","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself_Exam_Score_Page.pdf"],"chapter_34_reason_the_constitutional_argument_yourself_exam_attachment.pdf":["Chapter_34_Reason_the_Constitutional_Argument_Yourself_EXAM_ATTACHMENT.pdf","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself_Exam.pdf"],"chapter_34_reason_the_constitutional_argument_yourself_exam_attachment.docx":["Chapter_34_Reason_the_Constitutional_Argument_Yourself_EXAM_ATTACHMENT.docx","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself_Exam.docx"],"chapter_34_reason_the_constitutional_argument_yourself_exam_score_page.pdf":["Chapter_34_Reason_the_Constitutional_Argument_Yourself_EXAM_SCORE_PAGE.pdf","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself_Exam_Score_Page.pdf"],"the_forgotten_half_of_the_patent_clause_exam_score_page.pdf":["The_Forgotten_Half_of_the_Patent_Clause_Exam_Score_Page.pdf","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself_Exam_Score_Page.pdf"],"foreword.html":["Foreword.html","https://marti124.github.io/Patent_BkSignup/Foreword.html"],"invitation_to_review.pdf":["Invitation_to_Review.pdf","https://marti124.github.io/Patent_Exam/Invitation_to_Review.html"],"twenty_holdings_survey_matrix.xlsx":["Twenty_Holdings_Survey_Matrix.xlsx","https://marti124.github.io/Patent_EndNotes/Twenty_Holdings_Survey_Matrix.xlsx"],"twenty_holdings_survey_matrix_v1.xlsx":["Twenty_Holdings_Survey_Matrix_v1.xlsx","https://marti124.github.io/Patent_EndNotes/Twenty_Holdings_Survey_Matrix.xlsx"],"hand_out_with_patent_book.pdf":["Hand_out_with_Patent_Book.pdf","https://marti124.github.io/Patent_BkSignup/The_Last_Human_Driver_Claim_and_Posters.pdf"],"handout_core_argument_for_the_forgotten_half_of_the_patent_clause.pdf":["Handout_Core_Argument_for_the_Forgotten_Half_of_the_Patent_Clause.pdf","https://marti124.github.io/Patent_BkSignup/The_Last_Human_Driver_Claim_and_Posters.pdf"],"handout_four_websites.pdf":["Handout_Four_Websites.pdf","https://marti124.github.io/Patent_BkSignup/"],"handout_the_forgotten_half_of_the_patent_clause (single edition).pdf":["Handout_The_Forgotten_Half_of_the_Patent_Clause (Single Edition).pdf","https://marti124.github.io/Patent_BkSignup/The_Last_Human_Driver_Claim_and_Posters.pdf"],"handout_the_second_monopoly.pdf":["Handout_The_Second_Monopoly.pdf","https://marti124.github.io/Patent_BkSignup/The_Last_Human_Driver_Claim_and_Posters.pdf"],"forgotten_half_claim_and_posters.pdf":["Forgotten_Half_Claim_and_Posters.pdf","https://marti124.github.io/Patent_BkSignup/The_Last_Human_Driver_Claim_and_Posters.pdf"],"second_monopoly_claim_and_posters.pdf":["Second_Monopoly_Claim_and_Posters.pdf","https://marti124.github.io/Patent_BkSignup/The_Last_Human_Driver_Claim_and_Posters.pdf"],"the_second_monopoly_abstract.pdf":["The_Second_Monopoly_Abstract.pdf","https://marti124.github.io/Patent_BkSignup/The_Last_Human_Driver_Claim_and_Posters.pdf"],"tldr_version_of_the_second_monopoly.html":["TLDR_Version_of_The_Second_Monopoly.html","https://marti124.github.io/Patent_BkSignup/TLDR_Version_of_The_Last_Human_Driver.html"],"two_counts_expired_patent_court_battle.pdf":["Two_Counts_Expired_Patent_Court_Battle.pdf","https://marti124.github.io/Patent_BkSignup/TLDR_Version_of_The_Last_Human_Driver.html#table41"],"nineteen_plaintiff_wheel_poster.pdf":["Nineteen_Plaintiff_Wheel_Poster.pdf","https://marti124.github.io/Patent_BkSignup/Bk_Poster.pdf"],"nineteen_plaintiff_wheel_poster.png":["Nineteen_Plaintiff_Wheel_Poster.png","https://marti124.github.io/Patent_BkSignup/Bk_Poster.png"],"nineteen_plaintiff_wheel_poster_v24_color.svg":["Nineteen_Plaintiff_Wheel_Poster_v24_color.svg","https://marti124.github.io/Patent_BkSignup/Poster.html"],"nineteen_plaintiff_wheel_poster_v25_color.svg":["Nineteen_Plaintiff_Wheel_Poster_v25_color.svg","https://marti124.github.io/Patent_BkSignup/Poster.html"],"appendix_a_v292.docx":["Appendix_A_v292.docx","https://marti124.github.io/Patent_EndNotes/The_Last_Human_Driver_EndNotes.html#appendix-a"],"appendix_a_v295.docx":["Appendix_A_v295.docx","https://marti124.github.io/Patent_EndNotes/The_Last_Human_Driver_EndNotes.html#appendix-a"],"appendix_a_v296.docx":["Appendix_A_v296.docx","https://marti124.github.io/Patent_EndNotes/The_Last_Human_Driver_EndNotes.html#appendix-a"],"appendix_a_v297.docx":["Appendix_A_v297.docx","https://marti124.github.io/Patent_EndNotes/The_Last_Human_Driver_EndNotes.html#appendix-a"],"appendix_a_v303.docx":["Appendix_A_v303.docx","https://marti124.github.io/Patent_EndNotes/The_Last_Human_Driver_EndNotes.html#appendix-a"],"appendix_d_how_widely_the_chapter_29_rulings_are_taught_and_cited_v5.docx":["Appendix_D_How_Widely_the_Chapter_29_Rulings_Are_Taught_and_Cited_v5.docx","https://marti124.github.io/Patent_EndNotes/Appendix_D_Taught_and_Cited.pdf"],"bk_z_book_endnotes_v291.docx":["Bk_Z_Book_Endnotes_v291.docx","https://marti124.github.io/Patent_EndNotes/The_Last_Human_Driver_EndNotes.html"],"forgotten_half_endnotes.html":["Forgotten_Half_EndNotes.html","https://marti124.github.io/Patent_EndNotes/The_Last_Human_Driver_EndNotes.html"],"forgotten_half_full_endnotes.html":["Forgotten_Half_Full_EndNotes.html","https://marti124.github.io/Patent_EndNotes/The_Last_Human_Driver_EndNotes.html"],"the_second_monopoly_endnotes.html":["The_Second_Monopoly_EndNotes.html","https://marti124.github.io/Patent_EndNotes/The_Last_Human_Driver_EndNotes.html"],"forgotten_half_full_endnotes.pdf":["Forgotten_Half_Full_EndNotes.pdf","https://marti124.github.io/Patent_EndNotes/The_Last_Human_Driver_EndNotes.pdf"],"the_second_monopoly_endnotes.pdf":["The_Second_Monopoly_EndNotes.pdf","https://marti124.github.io/Patent_EndNotes/The_Last_Human_Driver_EndNotes.pdf"],"book_brief.html":["Book_Brief.html","https://marti124.github.io/Patent_Exam/Book_Brief.html"],"four_problems_one_remedy.html":["Four_Problems_One_Remedy.html","https://marti124.github.io/Patent_Exam/Four_Problems_One_Remedy.html"],"handout_the_forgotten_half_of_the_patent_clause.pdf":["Handout_The_Forgotten_Half_of_the_Patent_Clause.pdf","https://marti124.github.io/Patent_Exam/Handout_The_Forgotten_Half_of_the_Patent_Clause.pdf"],"invitation_to_review.html":["Invitation_to_Review.html","https://marti124.github.io/Patent_Exam/Invitation_to_Review.html"],"preface.html":["Preface.html","https://marti124.github.io/Patent_Exam/Preface.html"],"reason_the_constitutional_argument_yourself.html":["Reason_the_Constitutional_Argument_Yourself.html","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself.html"],"reason_the_constitutional_argument_yourself.pdf":["Reason_the_Constitutional_Argument_Yourself.pdf","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself.pdf"],"reason_the_constitutional_argument_yourself_exam.docx":["Reason_the_Constitutional_Argument_Yourself_Exam.docx","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself_Exam.docx"],"reason_the_constitutional_argument_yourself_exam.pdf":["Reason_the_Constitutional_Argument_Yourself_Exam.pdf","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself_Exam.pdf"],"reason_the_constitutional_argument_yourself_exam_score_page.pdf":["Reason_the_Constitutional_Argument_Yourself_Exam_Score_Page.pdf","https://marti124.github.io/Patent_Exam/Reason_the_Constitutional_Argument_Yourself_Exam_Score_Page.pdf"],"second_monopoly_chapter_35.html":["Second_Monopoly_Chapter_35.html","https://marti124.github.io/Patent_Exam/Second_Monopoly_Chapter_35.html"],"smart_exceptions_ai_policies.html":["Smart_Exceptions_AI_Policies.html","https://marti124.github.io/Patent_Exam/Smart_Exceptions_AI_Policies.html"],"when_outsiders_advance_constitutional_law.html":["When_Outsiders_Advance_Constitutional_Law.html","https://marti124.github.io/Patent_Exam/When_Outsiders_Advance_Constitutional_Law.html"],"x_testimonials.pdf":["X_Testimonials.pdf","https://marti124.github.io/Patent_Exam/X_Testimonials.pdf"]};
+(function(){
+  var name=location.pathname.split('/').pop();
+  try{name=decodeURIComponent(name);}catch(e){}
+  name=name.replace(/[\s.,;:)\]>"'\u2019\u201d]+$/,'');
+  var hit=Object.prototype.hasOwnProperty.call(moved,name.toLowerCase())?moved[name.toLowerCase()]:null;
+  if(!hit)return;
+  var to=hit[1], ext=to.split('#')[0].split('.').pop().toLowerCase();
+  if(location.hash&&to.indexOf('#')<0&&ext==='html')to+=location.hash;
+  if(to.split('#')[0]===location.href.split(/[?#]/)[0])return;
+  var file=hit[1].split('#')[0].split('/').pop();
+  document.getElementById('was').textContent=name;
+  document.getElementById('now').textContent=file||'the book\u2019s sign-up page';
+  var go=document.getElementById('go'),addr=document.getElementById('addr');
+  go.href=addr.href=to;addr.textContent=hit[1];
+  go.textContent={pdf:'Open the PDF',docx:'Get the Word file',xlsx:'Get the spreadsheet',png:'Open the picture',mp3:'Play the audio'}[ext]||'Go to the page';
+  document.getElementById('missing').hidden=true;
+  document.getElementById('found').hidden=false;
+  document.title='This file has moved \u2014 The Last Human Driver';
+})();
+</script>
+</body>
+</html>
